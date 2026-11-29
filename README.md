@@ -1,8 +1,8 @@
 # Ember & Tide — Lantern Duel
 
 [![Competition](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![Rank](https://make.fun/badge/diboyy/best-two-player-fighting-game-20261129-1200-entry/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![Reward](https://make.fun/badge/diboyy/best-two-player-fighting-game-20261129-1200-entry/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![Rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/diboyy/best-two-player-fighting-game-20261129-1200-entry/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![Reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/diboyy/best-two-player-fighting-game-20261129-1200-entry/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
 
 An original two-player fighting game for the [best two-player fighting game bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200): **Pip the Ember Imp** vs **Brine the Tide Golem**, duelling on a lantern-lit pier at night. Best of 3 rounds, 60-second timer, first to 2 round wins takes the duel.
 
