@@ -1,0 +1,38 @@
+/* Ember & Tide — page chrome around the canvas. The game itself draws
+   everything inside the canvas; this file only frames it on the page. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0b0e1a;
+  color: #e8e4d8;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+#stage-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #10142a;
+  border: 3px solid #3a2f5a;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(255, 120, 40, 0.18), 0 0 42px rgba(40, 180, 220, 0.12);
+}
+
+#help {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  justify-content: center;
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #b9b4a4;
+}
+
+#help b { color: #ffd27a; }
